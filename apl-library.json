@@ -1,20 +1,20 @@
 {
-  "name": "skfolio",
-  "package": "skfolio",
-  "version": "1.0.0",
-  "title": "مكتبة skfolio — مكتبة skfolio للغة APL للغة APL",
-  "description": "مكتبة skfolio للغة APL. كلمات عربية للغة APL تلف حزمة skfolio.",
-  "entry": "skfolio_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "skfolio"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "skfolio"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-skfolio"
+ "name": "skfolio",
+ "package": "skfolio",
+ "version": "1.0.0",
+ "title": "مكتبة skfolio للغة APL",
+ "description": "مكتبة skfolio للغة APL. كلمات عربية للغة APL تلف حزمة skfolio.",
+ "entry": "skfolio_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "skfolio"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "skfolio"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-skfolio"
 }
