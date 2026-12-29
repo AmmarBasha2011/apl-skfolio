@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة skfolio للغة APL
 
 مكتبة skfolio للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `skfolio`.
